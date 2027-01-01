@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # 🌿 AgriSense AI
 
@@ -56,8 +56,8 @@ flowchart LR
 ## 📊 Model Performance
 | Metric (PlantVillage test images) | Score |
 |---|---|
-| Accuracy | **97.0%** |
-| Macro F1-score | **0.961** |
+| Accuracy | **94.6%** |
+| Accuracy on PlantDoc internet photos | **57.6%** |
 
 > Accuracy on real farm photos has not yet been measured.
 
